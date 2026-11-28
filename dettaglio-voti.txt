@@ -8,10 +8,10 @@ Pavlovic: 6
 Rrahmani: 6
 Bellanova: 6
 Mandragora: 6
-Sucic P.: 6
+Sucic P.: 9
 De Bruyne: 6
 Rabiot: 6
-Frattesi: 6
+Frattesi: 6.5
 De Ketelaere: 6
 
 PANCHINA
@@ -23,7 +23,7 @@ Atta: 6
 Thorstvedt: 6
 Douglas Luiz: 6
 Scamacca: 6
-Pinamonti: 6
+Pinamonti: 5.5
 Dovbyk: 0
 Bowie: 6
 
@@ -41,7 +41,7 @@ Kessiè: 6
 Cissè A.: 6
 Ederson D.S.: 6
 Soulè: 6
-Martinez L.: 6
+Martinez L.: 10.5
 Lang: 6
 
 PANCHINA
@@ -50,7 +50,7 @@ Stankovic F.: 8.5
 Bremer: 6
 Lucumì: 6
 Cambiaso: 6
-Comuzzo: 6
+Comuzzo: 5.5
 Alajbegovic: 6
 Koopmeiners: 6
 Pavard: 6
@@ -63,9 +63,9 @@ F,C SHAKA
 ========================================
 
 TITOLARI
-Mandas: 7
+Mandas: 6
 Kamara H.: 6
-Bisseck: 6
+Bisseck: 6.5
 Spence: 6
 Calò: 6.5
 Mora: 6
@@ -76,7 +76,7 @@ Douvikas: 6
 Krstovic: 6
 
 PANCHINA
-Motta: 6
+Motta: 0
 Vicario: 6
 Stones: 6
 Holm: 0
@@ -97,11 +97,11 @@ Real Barbarian
 
 TITOLARI
 Martinez Jo.: 6
-Dimarco: 6
+Dimarco: 6.5
 Theate: 6.5
 Molina N.: 6
 Pulisic: 6
-Diouf: 6
+Diouf: 7.5
 Orsolini: 6
 Zaniolo: 6
 Ramos G.: 6
@@ -116,7 +116,7 @@ Mina: 6
 Palma: 6
 Idzes: 6
 Ostigard: 6
-Taylor K.: 6
+Taylor K.: 0
 Jashari: 6
 Hutchinson: 6
 Sarr P.: 6
@@ -147,10 +147,10 @@ Neres: 6
 Perrone: 6
 Bartesaghi: 6
 Romano: 6
-Fitz-Jim: 6
+Fitz-Jim: 0
 Kabasele: 6
 Gonzalez N.: 6
-Provedel: 6
+Provedel: 8
 
 
 CA River Nave
@@ -162,7 +162,7 @@ Kempf: 6
 Tiago Gabriel: 6
 Hermoso: 6
 Konè M.: 6
-Barella: 6
+Barella: 6.5
 Politano: 6
 Bernardeschi: 5.5
 Bobcek: 17
@@ -171,17 +171,17 @@ Malen: 6
 
 PANCHINA
 Delprato: 4.5
-Vasquez: 6
+Vasquez: 5.5
 Berardi: 6
 Esposito Se.: 6
-Vlasic: 6
+Vlasic: 5.5
 Gaetano: 6
 El Shaarawy: 6
 Diego Carlos: 0
 Celik: 6
 Koulierakis: 6
-Perri: 7
-Bijlow: 6
+Perri: 4.5
+Bijlow: 3
 Romero D.: 0
 Chukwueze: 6
 
@@ -197,7 +197,7 @@ Couto: 6
 Moreira: 6
 Paz N.: 6
 Mastantuono: 6
-Zaccagni: 6
+Zaccagni: 9
 Yeboah J.: 5
 Pellegrino M.: 6
 Laurientè: 6
@@ -213,8 +213,8 @@ Bastoni: 6
 Zambo Anguissa: 6
 Da Cunha: 6
 Oulai: 6
-Casadei: 6
-Adams C.: 6
+Casadei: 5
+Adams C.: 10
 Diao: 6
 
 
@@ -231,13 +231,13 @@ Mbangula: 5.5
 Zielinski: 6
 McTominay: 6
 McKennie: 6
-Thuram: 6
+Thuram: 10
 Kolo Muani: 6
 
 PANCHINA
 Carnesecchi: 6
 Sportiello: 6
-Belghali: 6
+Belghali: 0
 Di Lorenzo: 6
 Modric: 6
 Milla: 6
