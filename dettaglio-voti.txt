@@ -34,8 +34,8 @@ TITOLARI
 Svilar: 5
 Lulli: 6.5
 Bremer: 6
-Chalobah T.: 5.5
-Baturina: 6
+Chalobah T.: 5
+Baturina: 5.5
 Kessiè: 6
 Cissè A.: 6
 Alajbegovic: 6
@@ -71,8 +71,8 @@ Goncalves P.: 6
 Calò: 6
 Ekkelenkamp: 6
 Krstovic: 6
-Douvikas: 5.5
-Varela G.: 10.5
+Douvikas: 5
+Varela G.: 11
 
 PANCHINA
 Mandas: 6
@@ -143,13 +143,13 @@ Dybala: 5.5
 PANCHINA
 Neres: 6
 Bartesaghi: 6
-Perrone: 5.5
+Perrone: 5
 Rowe: 6
 Fitz-Jim: 6
 Romano: 6
 Piccoli: 6.5
 Pasalic: 6
-Provedel: 6
+Provedel: 7
 Kabasele: 6
 
 
@@ -173,7 +173,7 @@ PANCHINA
 Perri: 6
 Okoye: 6
 Koulierakis: 6
-Kempf: 6
+Kempf: 0
 Delprato: 6
 Bernardeschi: 6
 Vlasic: 6
@@ -191,11 +191,11 @@ Fc Galaxy
 
 TITOLARI
 Butez: 4
-Valle: 5
+Valle: 4.5
 Jimenez A.: 6
-Couto: 5
+Couto: 4.5
 Zaccagni: 6
-Paz N.: 5.5
+Paz N.: 5
 Moreira: 6
 Mastantuono: 6
 Laurientè: 6
@@ -203,7 +203,7 @@ Pellegrino M.: 6
 Yeboah J.: 6
 
 PANCHINA
-Sanchez Ro.: 6
+Sanchez Ro.: 0
 De Gea: 6
 Kaiki: 6
 Kelly L.: 6
@@ -213,7 +213,7 @@ Bastoni: 6
 Da Cunha: 5
 Casadei: 6
 Oulai: 6
-Diao: 6
+Diao: 5.5
 Adams C.: 6
 
 
@@ -238,8 +238,8 @@ Carnesecchi: 6
 Balerdi: 6
 Di Lorenzo: 6
 Mbangula: 0
-Milla: 6
-Colpani: 6
+Milla: 0
+Colpani: 0
 Solet: 6
 Bonny: 6
 Boga: 6
