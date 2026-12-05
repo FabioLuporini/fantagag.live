@@ -1,253 +1,252 @@
-PS Marlia United
-========================================
-
-TITOLARI
-Svilar: 7
-Lulli: 6.5
-Akanji: 6.5
-Chalobah T.: 6
-Baturina: 5.5
-Kessiè: 6
-Cissè A.: 6
-Ederson D.S.: 6
-Soulè: 14
-Martinez L.: 10.5
-Lang: 6.5
-
-PANCHINA
-Gollini: 0
-Stankovic F.: 8.5
-Bremer: 5
-Lucumì: 6
-Cambiaso: 6.5
-Comuzzo: 5.5
-Alajbegovic: 5.5
-Koopmeiners: 5
-Pavard: 0
-Lucca: 0
-Mendy P.: 6
-Cambiaghi: 5.5
-
-
-CA River Nave
-========================================
-
-TITOLARI
-Okoye: 7.5
-Kempf: 6
-Tiago Gabriel: 6
-Hermoso: 7
-Konè M.: 7.5
-Barella: 7
-Politano: 5.5
-Bernardeschi: 5.5
-Bobcek: 17
-Ghedjemis: 7
-Malen: 11.5
-
-PANCHINA
-Delprato: 4.5
-Vasquez: 5
-Berardi: 5.5
-Esposito Se.: 5.5
-Vlasic: 5.5
-Gaetano: 6
-El Shaarawy: 0
-Diego Carlos: 0
-Celik: 5.5
-Koulierakis: 6
-Perri: 4.5
-Bijlow: 1.5
-Romero D.: 0
-Chukwueze: 6
-
-
-Real Barbarian
-========================================
-
-TITOLARI
-Martinez Jo.: 0
-Dimarco: 6.5
-Theate: 6.5
-Molina N.: 0
-Pulisic: 6
-Diouf: 8
-Orsolini: 6
-Zaniolo: 8
-Ramos G.: 6
-Simeone: 6
-Woltemade: 6
-
-PANCHINA
-Turati: 0
-Muric: 8
-Kristensen T.: 6
-Mina: 6
-Palma: 0
-Idzes: 6
-Ostigard: 0
-Taylor K.: 0
-Jashari: 6
-Hutchinson: 6
-Sarr P.: 5
-Gnonto: 0
-Davis K.: 0
-Yildiz: 0
-
-
-Loop FC
-========================================
-
-TITOLARI
-Skorupski: 8
-Ramon: 7
-Balerdi: 6
-Wesley: 6.5
-Carlos Augusto: 6
-Mbangula: 5.5
-Zielinski: 6
-McTominay: 5.5
-McKennie: 5.5
-Thuram: 13.5
-Kolo Muani: 3
-
-PANCHINA
-Carnesecchi: 6
-Sportiello: 6
-Belghali: 0
-Di Lorenzo: 0
-Modric: 6
-Milla: 6
-Colpani: 0
-Spinazzola: 6.5
-Solet: 6.5
-Bonny: 0
-Boga: 0
-Raspadori: 6
-Beto: 5.5
-Calhanoglu: 0
-
-
-Fc Galaxy
-========================================
-
-TITOLARI
-Butez: 7
-Kaiki: 6
-Jimenez A.: 5
-Couto: 6.5
-Moreira: 6
-Paz N.: 12
-Mastantuono: 5
-Zaccagni: 9
-Yeboah J.: 5
-Pellegrino M.: 5.5
-Laurientè: 5.5
-
-PANCHINA
-Sanchez Ro.: 0
-De Gea: 5.5
-Valdepenas: 5.5
-Valle: 5.5
-Mangas: 5
-Kelly L.: 0
-Bastoni: 0
-Zambo Anguissa: 6
-Da Cunha: 6
-Oulai: 0
-Casadei: 5
-Adams C.: 10
-Diao: 0
-
-
 Fc Amaca Boys
 ========================================
 
 TITOLARI
 Maignan: 6
-Scalvini: 6
 Pavlovic: 6
 Rrahmani: 6
-Bellanova: 6
-Mandragora: 6
-Sucic P.: 9
-De Bruyne: 0
+Kalulu: 6
+Thorstvedt: 6
+Frattesi: 6
+Sucic P.: 6
 Rabiot: 6
-Frattesi: 6.5
+Atta: 6
+Pinamonti: 6
 De Ketelaere: 6
 
 PANCHINA
 Caprile: 6
 Falcone: 6
+Dragusin: 6
+Scalvini: 6
+Bellanova: 6
 Bernasconi: 6
-Dragusin: 5
-Atta: 0
-Thorstvedt: 6
-Douglas Luiz: 0
+Mandragora: 6
+Douglas Luiz: 6
+Bowie: 6
 Scamacca: 6
-Pinamonti: 5.5
-Dovbyk: 0
-Bowie: 5.5
+
+
+PS Marlia United
+========================================
+
+TITOLARI
+Svilar: 5
+Lulli: 6.5
+Bremer: 6
+Chalobah T.: 5.5
+Baturina: 6
+Kessiè: 6
+Cissè A.: 6
+Alajbegovic: 6
+Soulè: 5.5
+Martinez L.: 6
+Lang: 6
+
+PANCHINA
+Gollini: 0
+Stankovic F.: 6
+Akanji: 6
+Pavard: 6
+Lucumì: 6
+Cambiaso: 6
+Comuzzo: 6
+Ederson D.S.: 6
+Koopmeiners: 6
+Mendy P.: 6
+Lucca: 6
+Cambiaghi: 7
 
 
 F,C SHAKA
 ========================================
 
 TITOLARI
-Mandas: 6
-Kamara H.: 7
-Bisseck: 6.5
-Spence: 0
-Calò: 6.5
-Mora: 8
+Vicario: 6
+Kamara H.: 6
+Stones: 6
+Spence: 6
+Mora: 5.5
 Goncalves P.: 6
-Gudmundsson A.: 6
-Kvernadze: 6
-Douvikas: 14
+Calò: 6
+Ekkelenkamp: 6
 Krstovic: 6
+Douvikas: 5.5
+Varela G.: 10.5
 
 PANCHINA
-Motta: 0
-Vicario: 2.5
-Stones: 6
-Holm: 0
+Mandas: 6
+Motta: 6
+Badiashile: 6
+Bisseck: 6
 Vojvoda: 6
-Badiashile: 0
-Valeri: 0
+Valeri: 6
+Holm: 0
+Gudmundsson A.: 6
 Samardzic: 6
-Ekkelenkamp: 6
-Jones C.: 6.5
+Jones C.: 6
 Massolin: 6
-Varela G.: 5.5
-Castro S.: 9.5
-Raimondo: 0
+Castro S.: 5
+Raimondo: 6
+Kvernadze: 6
+
+
+Real Barbarian
+========================================
+
+TITOLARI
+Martinez Jo.: 6
+Dimarco: 6
+Idzes: 6
+Molina N.: 5.5
+Pulisic: 6
+Diouf: 6
+Orsolini: 6
+Zaniolo: 6
+Hutchinson: 6
+Ramos G.: 6
+Woltemade: 6
+
+PANCHINA
+Turati: 6
+Muric: 6
+Kristensen T.: 6
+Palma: 6
+Theate: 6
+Ostigard: 6
+Mina: 6
+Jashari: 6
+Taylor K.: 6
+Sarr P.: 6
+Simeone: 6
+Yildiz: 6
+Gnonto: 6
+Davis K.: 6
 
 
 A.C. Looters
 ========================================
 
 TITOLARI
-Milinkovic-Savic V.: 7
-Ndicka: 6.5
+Milinkovic-Savic V.: 6
 Gila: 6
-Mancini: 0
-Cristante: 6.5
-Conceicao: 5.5
-Rowe: 6
-Pasalic: 6
+Ndicka: 6
+Miranda J.: 5.5
+Mancini: 5
+Cristante: 6
+Gonzalez N.: 6
+Conceicao: 6
 Esposito F.P.: 6
-Hojlund: 5
-Dybala: 6
+Hojlund: 6
+Dybala: 5.5
 
 PANCHINA
-Piccoli: 5.5
-Neres: 5.5
-Perrone: 6
+Neres: 6
 Bartesaghi: 6
+Perrone: 5.5
+Rowe: 6
+Fitz-Jim: 6
 Romano: 6
-Fitz-Jim: 0
-Kabasele: 6.5
-Gonzalez N.: 0
-Provedel: 8
+Piccoli: 6.5
+Pasalic: 6
+Provedel: 6
+Kabasele: 6
+
+
+CA River Nave
+========================================
+
+TITOLARI
+Bijlow: 6
+Celik: 6
+Vasquez: 6
+Hermoso: 0
+Konè M.: 0
+El Shaarawy: 6
+Politano: 6
+Barella: 6
+Esposito Se.: 6
+Malen: 3.5
+Berardi: 6
+
+PANCHINA
+Perri: 6
+Okoye: 6
+Koulierakis: 6
+Kempf: 6
+Delprato: 6
+Bernardeschi: 6
+Vlasic: 6
+Gaetano: 6
+Ghedjemis: 6
+Bobcek: 6
+Romero D.: 6
+Tiago Gabriel: 6
+Diego Carlos: 6
+Chukwueze: 6
+
+
+Fc Galaxy
+========================================
+
+TITOLARI
+Butez: 4
+Valle: 5
+Jimenez A.: 6
+Couto: 5
+Zaccagni: 6
+Paz N.: 5.5
+Moreira: 6
+Mastantuono: 6
+Laurientè: 6
+Pellegrino M.: 6
+Yeboah J.: 6
+
+PANCHINA
+Sanchez Ro.: 6
+De Gea: 6
+Kaiki: 6
+Kelly L.: 6
+Valdepenas: 6
+Mangas: 11.5
+Bastoni: 6
+Da Cunha: 5
+Casadei: 6
+Oulai: 6
+Diao: 6
+Adams C.: 6
+
+
+Loop FC
+========================================
+
+TITOLARI
+Sportiello: 6
+Ramon: 5
+Spinazzola: 6
+Wesley: 6.5
+Carlos Augusto: 6
+Belghali: 6
+Modric: 6
+Zielinski: 6
+McTominay: 6
+McKennie: 6
+Thuram: 6
+
+PANCHINA
+Carnesecchi: 6
+Balerdi: 6
+Di Lorenzo: 6
+Mbangula: 0
+Milla: 6
+Colpani: 6
+Solet: 6
+Bonny: 6
+Boga: 6
+Raspadori: 6
+Beto: 6
+Calhanoglu: 6
+Skorupski: 11.5
+Kolo Muani: 6
 
 
