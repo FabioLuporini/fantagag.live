@@ -4,7 +4,7 @@ Fc Amaca Boys
 TITOLARI
 Maignan: 6
 Pavlovic: 6
-Rrahmani: 6
+Rrahmani: 5.5
 Kalulu: 6
 Thorstvedt: 6
 Frattesi: 6
@@ -16,7 +16,7 @@ De Ketelaere: 6
 
 PANCHINA
 Caprile: 6
-Falcone: 7
+Falcone: 11
 Dragusin: 6
 Scalvini: 6
 Bellanova: 6
@@ -128,7 +128,7 @@ A.C. Looters
 ========================================
 
 TITOLARI
-Milinkovic-Savic V.: 7
+Milinkovic-Savic V.: 4.5
 Gila: 6
 Ndicka: 6
 Miranda J.: 5.5
@@ -137,7 +137,7 @@ Cristante: 6
 Gonzalez N.: 6
 Conceicao: 6
 Esposito F.P.: 14
-Hojlund: 6
+Hojlund: 5.5
 Dybala: 5.5
 
 PANCHINA
@@ -229,14 +229,14 @@ Carlos Augusto: 5
 Belghali: 6
 Modric: 6
 Zielinski: 4.5
-McTominay: 6
+McTominay: 4
 McKennie: 6
 Thuram: 9.5
 
 PANCHINA
 Carnesecchi: 6
 Balerdi: 6
-Di Lorenzo: 6
+Di Lorenzo: 5.5
 Mbangula: 0
 Milla: 0
 Colpani: 0
