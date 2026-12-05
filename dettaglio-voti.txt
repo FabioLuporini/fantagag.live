@@ -8,7 +8,7 @@ Rrahmani: 6
 Kalulu: 6
 Thorstvedt: 6
 Frattesi: 6
-Sucic P.: 6
+Sucic P.: 5
 Rabiot: 6
 Atta: 6
 Pinamonti: 6
@@ -16,7 +16,7 @@ De Ketelaere: 6
 
 PANCHINA
 Caprile: 6
-Falcone: 6
+Falcone: 7
 Dragusin: 6
 Scalvini: 6
 Bellanova: 6
@@ -40,14 +40,14 @@ Kessiè: 6
 Cissè A.: 6
 Alajbegovic: 6
 Soulè: 5.5
-Martinez L.: 6
+Martinez L.: 7
 Lang: 6
 
 PANCHINA
 Gollini: 0
 Stankovic F.: 6
-Akanji: 6
-Pavard: 6
+Akanji: 4
+Pavard: 0
 Lucumì: 6
 Cambiaso: 6
 Comuzzo: 6
@@ -64,11 +64,11 @@ F,C SHAKA
 TITOLARI
 Vicario: 6
 Kamara H.: 6
-Stones: 6
-Spence: 6
+Stones: 4.5
+Spence: 5
 Mora: 5.5
 Goncalves P.: 6
-Calò: 6
+Calò: 6.5
 Ekkelenkamp: 6
 Krstovic: 6
 Douvikas: 5
@@ -78,29 +78,29 @@ PANCHINA
 Mandas: 6
 Motta: 6
 Badiashile: 6
-Bisseck: 6
+Bisseck: 0
 Vojvoda: 6
 Valeri: 6
 Holm: 0
 Gudmundsson A.: 6
 Samardzic: 6
-Jones C.: 6
+Jones C.: 7
 Massolin: 6
 Castro S.: 5
-Raimondo: 6
-Kvernadze: 6
+Raimondo: 5.5
+Kvernadze: 0
 
 
 Real Barbarian
 ========================================
 
 TITOLARI
-Martinez Jo.: 6
-Dimarco: 6
+Martinez Jo.: 0
+Dimarco: 7
 Idzes: 6
 Molina N.: 5.5
 Pulisic: 6
-Diouf: 6
+Diouf: 7.5
 Orsolini: 6
 Zaniolo: 6
 Hutchinson: 6
@@ -128,7 +128,7 @@ A.C. Looters
 ========================================
 
 TITOLARI
-Milinkovic-Savic V.: 6
+Milinkovic-Savic V.: 7
 Gila: 6
 Ndicka: 6
 Miranda J.: 5.5
@@ -136,7 +136,7 @@ Mancini: 5
 Cristante: 6
 Gonzalez N.: 6
 Conceicao: 6
-Esposito F.P.: 6
+Esposito F.P.: 14
 Hojlund: 6
 Dybala: 5.5
 
@@ -149,7 +149,7 @@ Fitz-Jim: 6
 Romano: 6
 Piccoli: 6.5
 Pasalic: 6
-Provedel: 7
+Provedel: 2
 Kabasele: 6
 
 
@@ -164,7 +164,7 @@ Hermoso: 0
 Konè M.: 0
 El Shaarawy: 6
 Politano: 6
-Barella: 6
+Barella: 5
 Esposito Se.: 6
 Malen: 3.5
 Berardi: 6
@@ -178,8 +178,8 @@ Delprato: 6
 Bernardeschi: 6
 Vlasic: 6
 Gaetano: 6
-Ghedjemis: 6
-Bobcek: 6
+Ghedjemis: 10.5
+Bobcek: 10.5
 Romero D.: 6
 Tiago Gabriel: 6
 Diego Carlos: 6
@@ -209,7 +209,7 @@ Kaiki: 6
 Kelly L.: 6
 Valdepenas: 6
 Mangas: 11.5
-Bastoni: 6
+Bastoni: 0
 Da Cunha: 5
 Casadei: 6
 Oulai: 6
@@ -225,13 +225,13 @@ Sportiello: 6
 Ramon: 5
 Spinazzola: 6
 Wesley: 6.5
-Carlos Augusto: 6
+Carlos Augusto: 5
 Belghali: 6
 Modric: 6
-Zielinski: 6
+Zielinski: 4.5
 McTominay: 6
 McKennie: 6
-Thuram: 6
+Thuram: 9.5
 
 PANCHINA
 Carnesecchi: 6
@@ -245,7 +245,7 @@ Bonny: 6
 Boga: 6
 Raspadori: 6
 Beto: 6
-Calhanoglu: 6
+Calhanoglu: 0
 Skorupski: 11.5
 Kolo Muani: 6
 
