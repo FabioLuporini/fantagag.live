@@ -12,19 +12,19 @@ Sucic P.: 5
 Rabiot: 6
 Atta: 6
 Pinamonti: 6
-De Ketelaere: 6
+De Ketelaere: 5.5
 
 PANCHINA
 Caprile: 6
 Falcone: 11.5
 Dragusin: 6
 Scalvini: 6
-Bellanova: 6
-Bernasconi: 6
-Mandragora: 6
+Bellanova: 7
+Bernasconi: 0
+Mandragora: 4.5
 Douglas Luiz: 6
 Bowie: 6
-Scamacca: 6
+Scamacca: 0
 
 
 PS Marlia United
@@ -33,10 +33,10 @@ PS Marlia United
 TITOLARI
 Svilar: 5
 Lulli: 6.5
-Bremer: 6
+Bremer: 6.5
 Chalobah T.: 5
 Baturina: 5.5
-Kessiè: 6
+Kessiè: 8
 Cissè A.: 6
 Alajbegovic: 6
 Soulè: 5.5
@@ -50,9 +50,9 @@ Akanji: 4
 Pavard: 0
 Lucumì: 6
 Cambiaso: 6
-Comuzzo: 6
+Comuzzo: 7.5
 Ederson D.S.: 6
-Koopmeiners: 6
+Koopmeiners: 6.5
 Mendy P.: 6
 Lucca: 5.5
 Cambiaghi: 7
@@ -62,28 +62,28 @@ F,C SHAKA
 ========================================
 
 TITOLARI
-Vicario: 6
-Kamara H.: 6
+Vicario: 7
+Kamara H.: 5
 Stones: 4.5
 Spence: 5
 Mora: 5.5
 Goncalves P.: 6
 Calò: 6.5
 Ekkelenkamp: 6
-Krstovic: 6
+Krstovic: 10
 Douvikas: 5
 Varela G.: 11
 
 PANCHINA
-Mandas: 6
-Motta: 6
+Mandas: 4
+Motta: 0
 Badiashile: 0
 Bisseck: 0
-Vojvoda: 6
+Vojvoda: 5.5
 Valeri: 6
 Holm: 0
-Gudmundsson A.: 6
-Samardzic: 6
+Gudmundsson A.: 0
+Samardzic: 0
 Jones C.: 7
 Massolin: 6
 Castro S.: 5
@@ -110,13 +110,13 @@ Woltemade: 6
 PANCHINA
 Turati: 6
 Muric: 6
-Kristensen T.: 6
+Kristensen T.: 5
 Palma: 6
 Theate: 6
-Ostigard: 6
+Ostigard: 0
 Mina: 6
 Jashari: 6
-Taylor K.: 6
+Taylor K.: 0
 Sarr P.: 6
 Simeone: 6
 Yildiz: 6
@@ -135,7 +135,7 @@ Miranda J.: 5.5
 Mancini: 5
 Cristante: 6
 Gonzalez N.: 6
-Conceicao: 6
+Conceicao: 6.5
 Esposito F.P.: 14
 Hojlund: 5
 Dybala: 5.5
@@ -144,25 +144,25 @@ PANCHINA
 Neres: 5.5
 Bartesaghi: 6
 Perrone: 5
-Rowe: 6
-Fitz-Jim: 6
+Rowe: 5
+Fitz-Jim: 0
 Romano: 6
 Piccoli: 6.5
 Pasalic: 6
 Provedel: 2
-Kabasele: 6
+Kabasele: 4.5
 
 
 CA River Nave
 ========================================
 
 TITOLARI
-Bijlow: 6
+Bijlow: 4
 Celik: 6
-Vasquez: 6
+Vasquez: 6.5
 Hermoso: 0
 Konè M.: 0
-El Shaarawy: 6
+El Shaarawy: 0
 Politano: 5.5
 Barella: 5
 Esposito Se.: 6
@@ -170,14 +170,14 @@ Malen: 3.5
 Berardi: 6
 
 PANCHINA
-Perri: 6
-Okoye: 6
+Perri: 3.5
+Okoye: 5
 Koulierakis: 6
 Kempf: 0
 Delprato: 6
 Bernardeschi: 6
 Vlasic: 6
-Gaetano: 6
+Gaetano: 0
 Ghedjemis: 10.5
 Bobcek: 10.5
 Romero D.: 6
@@ -194,7 +194,7 @@ Butez: 4
 Valle: 4.5
 Jimenez A.: 6
 Couto: 4.5
-Zaccagni: 6
+Zaccagni: 10
 Paz N.: 5
 Moreira: 6
 Mastantuono: 6
@@ -211,22 +211,22 @@ Valdepenas: 6
 Mangas: 11.5
 Bastoni: 0
 Da Cunha: 5
-Casadei: 6
+Casadei: 10
 Oulai: 6
 Diao: 5.5
-Adams C.: 6
+Adams C.: 5
 
 
 Loop FC
 ========================================
 
 TITOLARI
-Sportiello: 6
+Sportiello: 4
 Ramon: 5
 Spinazzola: 0
 Wesley: 6.5
 Carlos Augusto: 5
-Belghali: 6
+Belghali: 5.5
 Modric: 6
 Zielinski: 4.5
 McTominay: 4
@@ -234,16 +234,16 @@ McKennie: 6
 Thuram: 9.5
 
 PANCHINA
-Carnesecchi: 6
+Carnesecchi: 0
 Balerdi: 6
 Di Lorenzo: 5
 Mbangula: 0
 Milla: 0
 Colpani: 0
-Solet: 6
+Solet: 5.5
 Bonny: 6
 Boga: 6
-Raspadori: 6
+Raspadori: 0
 Beto: 6
 Calhanoglu: 0
 Skorupski: 11.5
