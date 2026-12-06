@@ -2,8 +2,8 @@ Fc Amaca Boys
 ========================================
 
 TITOLARI
-Maignan: 6
-Pavlovic: 6
+Maignan: 7
+Pavlovic: 0
 Rrahmani: 5.5
 Kalulu: 6.5
 Thorstvedt: 6
@@ -22,7 +22,7 @@ Scalvini: 6
 Bellanova: 7
 Bernasconi: 0
 Mandragora: 4.5
-Douglas Luiz: 6
+Douglas Luiz: 0
 Bowie: 6
 Scamacca: 0
 
@@ -33,11 +33,11 @@ PS Marlia United
 TITOLARI
 Svilar: 5
 Lulli: 6.5
-Bremer: 7.5
+Bremer: 8
 Chalobah T.: 5
 Baturina: 5.5
 Kessiè: 8
-Cissè A.: 6
+Cissè A.: 6.5
 Alajbegovic: 10
 Soulè: 5.5
 Martinez L.: 7
@@ -48,11 +48,11 @@ Gollini: 0
 Stankovic F.: 6
 Akanji: 4
 Pavard: 0
-Lucumì: 6
+Lucumì: 0
 Cambiaso: 6.5
 Comuzzo: 7.5
 Ederson D.S.: 6
-Koopmeiners: 6.5
+Koopmeiners: 7
 Mendy P.: 6
 Lucca: 5.5
 Cambiaghi: 7
@@ -80,7 +80,7 @@ Motta: 0
 Badiashile: 0
 Bisseck: 0
 Vojvoda: 5
-Valeri: 6
+Valeri: 6.5
 Holm: 0
 Gudmundsson A.: 0
 Samardzic: 0
@@ -99,29 +99,29 @@ Martinez Jo.: 0
 Dimarco: 7
 Idzes: 6
 Molina N.: 5.5
-Pulisic: 6
+Pulisic: 5
 Diouf: 7.5
 Orsolini: 6
 Zaniolo: 5
-Hutchinson: 6
-Ramos G.: 6
+Hutchinson: 6.5
+Ramos G.: 5.5
 Woltemade: 10
 
 PANCHINA
 Turati: 6
 Muric: 6
 Kristensen T.: 5
-Palma: 6
+Palma: 0
 Theate: 6
 Ostigard: 0
 Mina: 6
-Jashari: 6
+Jashari: 10
 Taylor K.: 0
-Sarr P.: 6
+Sarr P.: 0
 Simeone: 6
-Yildiz: 6
+Yildiz: 0
 Gnonto: 6
-Davis K.: 6
+Davis K.: 0
 
 
 A.C. Looters
@@ -129,7 +129,7 @@ A.C. Looters
 
 TITOLARI
 Milinkovic-Savic V.: 5
-Gila: 6
+Gila: 0
 Ndicka: 6
 Miranda J.: 5.5
 Mancini: 5
@@ -180,10 +180,10 @@ Vlasic: 6
 Gaetano: 0
 Ghedjemis: 10.5
 Bobcek: 10.5
-Romero D.: 6
+Romero D.: 0
 Tiago Gabriel: 0
-Diego Carlos: 6
-Chukwueze: 6
+Diego Carlos: 6.5
+Chukwueze: 0
 
 
 Fc Galaxy
@@ -196,7 +196,7 @@ Jimenez A.: 6
 Couto: 4.5
 Zaccagni: 10
 Paz N.: 5
-Moreira: 6
+Moreira: 7
 Mastantuono: 6
 Laurientè: 6
 Pellegrino M.: 6
@@ -247,6 +247,6 @@ Raspadori: 0
 Beto: 6
 Calhanoglu: 0
 Skorupski: 11.5
-Kolo Muani: 6
+Kolo Muani: 0
 
 
