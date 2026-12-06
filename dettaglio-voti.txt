@@ -33,7 +33,7 @@ PS Marlia United
 TITOLARI
 Svilar: 5
 Lulli: 6.5
-Bremer: 6.5
+Bremer: 7.5
 Chalobah T.: 5
 Baturina: 5.5
 Kessiè: 8
@@ -69,7 +69,7 @@ Spence: 5
 Mora: 5.5
 Goncalves P.: 6
 Calò: 6.5
-Ekkelenkamp: 5.5
+Ekkelenkamp: 5
 Krstovic: 10
 Douvikas: 5
 Varela G.: 11
@@ -102,7 +102,7 @@ Molina N.: 5.5
 Pulisic: 6
 Diouf: 7.5
 Orsolini: 6
-Zaniolo: 5.5
+Zaniolo: 5
 Hutchinson: 6
 Ramos G.: 6
 Woltemade: 10
@@ -150,7 +150,7 @@ Romano: 6
 Piccoli: 6.5
 Pasalic: 6
 Provedel: 2
-Kabasele: 4
+Kabasele: 3.5
 
 
 CA River Nave
@@ -240,7 +240,7 @@ Di Lorenzo: 5
 Mbangula: 0
 Milla: 0
 Colpani: 0
-Solet: 5.5
+Solet: 5
 Bonny: 6
 Boga: 10
 Raspadori: 0
