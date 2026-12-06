@@ -38,7 +38,7 @@ Chalobah T.: 5
 Baturina: 5.5
 Kessiè: 8
 Cissè A.: 6
-Alajbegovic: 6
+Alajbegovic: 5.5
 Soulè: 5.5
 Martinez L.: 7
 Lang: 6
@@ -49,7 +49,7 @@ Stankovic F.: 6
 Akanji: 4
 Pavard: 0
 Lucumì: 6
-Cambiaso: 6
+Cambiaso: 6.5
 Comuzzo: 7.5
 Ederson D.S.: 6
 Koopmeiners: 6.5
@@ -69,7 +69,7 @@ Spence: 5
 Mora: 5.5
 Goncalves P.: 6
 Calò: 6.5
-Ekkelenkamp: 6
+Ekkelenkamp: 5.5
 Krstovic: 10
 Douvikas: 5
 Varela G.: 11
@@ -105,7 +105,7 @@ Orsolini: 6
 Zaniolo: 6
 Hutchinson: 6
 Ramos G.: 6
-Woltemade: 6
+Woltemade: 10
 
 PANCHINA
 Turati: 6
@@ -135,7 +135,7 @@ Miranda J.: 5.5
 Mancini: 5
 Cristante: 6
 Gonzalez N.: 6
-Conceicao: 6.5
+Conceicao: 8
 Esposito F.P.: 14
 Hojlund: 5
 Dybala: 5.5
@@ -150,7 +150,7 @@ Romano: 6
 Piccoli: 6.5
 Pasalic: 6
 Provedel: 2
-Kabasele: 4.5
+Kabasele: 4
 
 
 CA River Nave
@@ -171,7 +171,7 @@ Berardi: 6
 
 PANCHINA
 Perri: 3.5
-Okoye: 5
+Okoye: 4
 Koulierakis: 6
 Kempf: 0
 Delprato: 6
