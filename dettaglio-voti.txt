@@ -5,7 +5,7 @@ TITOLARI
 Maignan: 6
 Pavlovic: 6
 Rrahmani: 5.5
-Kalulu: 6
+Kalulu: 6.5
 Thorstvedt: 6
 Frattesi: 6
 Sucic P.: 5
@@ -38,7 +38,7 @@ Chalobah T.: 5
 Baturina: 5.5
 Kessiè: 8
 Cissè A.: 6
-Alajbegovic: 5.5
+Alajbegovic: 10
 Soulè: 5.5
 Martinez L.: 7
 Lang: 6
@@ -63,7 +63,7 @@ F,C SHAKA
 
 TITOLARI
 Vicario: 7
-Kamara H.: 5
+Kamara H.: 4.5
 Stones: 4.5
 Spence: 5
 Mora: 5.5
@@ -79,7 +79,7 @@ Mandas: 4
 Motta: 0
 Badiashile: 0
 Bisseck: 0
-Vojvoda: 5.5
+Vojvoda: 5
 Valeri: 6
 Holm: 0
 Gudmundsson A.: 0
@@ -102,7 +102,7 @@ Molina N.: 5.5
 Pulisic: 6
 Diouf: 7.5
 Orsolini: 6
-Zaniolo: 6
+Zaniolo: 5.5
 Hutchinson: 6
 Ramos G.: 6
 Woltemade: 10
@@ -171,7 +171,7 @@ Berardi: 6
 
 PANCHINA
 Perri: 3.5
-Okoye: 4
+Okoye: 2
 Koulierakis: 6
 Kempf: 0
 Delprato: 6
@@ -206,7 +206,7 @@ PANCHINA
 Sanchez Ro.: 0
 De Gea: 6
 Kaiki: 6
-Kelly L.: 6
+Kelly L.: 6.5
 Valdepenas: 6
 Mangas: 11.5
 Bastoni: 0
@@ -230,7 +230,7 @@ Belghali: 5.5
 Modric: 6
 Zielinski: 4.5
 McTominay: 4
-McKennie: 6
+McKennie: 6.5
 Thuram: 9.5
 
 PANCHINA
@@ -242,7 +242,7 @@ Milla: 0
 Colpani: 0
 Solet: 5.5
 Bonny: 6
-Boga: 6
+Boga: 10
 Raspadori: 0
 Beto: 6
 Calhanoglu: 0
