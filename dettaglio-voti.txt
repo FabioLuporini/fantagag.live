@@ -6,7 +6,7 @@ Maignan: 7
 Pavlovic: 0
 Rrahmani: 5.5
 Kalulu: 6.5
-Thorstvedt: 6
+Thorstvedt: 5.5
 Frattesi: 6
 Sucic P.: 5
 Rabiot: 6
@@ -15,7 +15,7 @@ Pinamonti: 6
 De Ketelaere: 5.5
 
 PANCHINA
-Caprile: 6
+Caprile: 4
 Falcone: 11.5
 Dragusin: 6
 Scalvini: 6
@@ -23,7 +23,7 @@ Bellanova: 7
 Bernasconi: 0
 Mandragora: 4.5
 Douglas Luiz: 0
-Bowie: 6
+Bowie: 7
 Scamacca: 0
 
 
@@ -45,7 +45,7 @@ Lang: 6
 
 PANCHINA
 Gollini: 0
-Stankovic F.: 6
+Stankovic F.: 5
 Akanji: 4
 Pavard: 0
 Lucumì: 0
@@ -53,7 +53,7 @@ Cambiaso: 6.5
 Comuzzo: 7.5
 Ederson D.S.: 6
 Koopmeiners: 7
-Mendy P.: 6
+Mendy P.: 5.5
 Lucca: 5.5
 Cambiaghi: 7
 
@@ -97,7 +97,7 @@ Real Barbarian
 TITOLARI
 Martinez Jo.: 0
 Dimarco: 7
-Idzes: 6
+Idzes: 6.5
 Molina N.: 5.5
 Pulisic: 5
 Diouf: 7.5
@@ -108,8 +108,8 @@ Ramos G.: 5.5
 Woltemade: 10
 
 PANCHINA
-Turati: 6
-Muric: 6
+Turati: 0
+Muric: 4.5
 Kristensen T.: 5
 Palma: 0
 Theate: 6
@@ -165,9 +165,9 @@ Konè M.: 0
 El Shaarawy: 0
 Politano: 5.5
 Barella: 5
-Esposito Se.: 6
+Esposito Se.: 0
 Malen: 3.5
-Berardi: 6
+Berardi: 7.5
 
 PANCHINA
 Perri: 3.5
@@ -192,19 +192,19 @@ Fc Galaxy
 TITOLARI
 Butez: 4
 Valle: 4.5
-Jimenez A.: 6
+Jimenez A.: 7.5
 Couto: 4.5
 Zaccagni: 10
 Paz N.: 5
 Moreira: 7
 Mastantuono: 6
-Laurientè: 6
-Pellegrino M.: 6
-Yeboah J.: 6
+Laurientè: 5.5
+Pellegrino M.: 13.5
+Yeboah J.: 6.5
 
 PANCHINA
 Sanchez Ro.: 0
-De Gea: 6
+De Gea: 5
 Kaiki: 6
 Kelly L.: 6.5
 Valdepenas: 6
@@ -212,7 +212,7 @@ Mangas: 11.5
 Bastoni: 0
 Da Cunha: 5
 Casadei: 10
-Oulai: 6
+Oulai: 5.5
 Diao: 5.5
 Adams C.: 5
 
