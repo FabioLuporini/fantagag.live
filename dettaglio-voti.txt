@@ -66,9 +66,9 @@ Valeri: 6
 Bisseck: 6
 Spence: 6
 Goncalves P.: 6
-Calò: 6
+Calò: 7.5
 Mora: 6
-Ekkelenkamp: 6
+Ekkelenkamp: 6.5
 Varela G.: 6
 Douvikas: 6
 Krstovic: 6
@@ -80,13 +80,13 @@ Badiashile: 6
 Kamara H.: 6
 Stones: 6
 Holm: 6
-Vojvoda: 6
+Vojvoda: 7.5
 Samardzic: 6
 Gudmundsson A.: 6
 Jones C.: 6
 Massolin: 6
 Raimondo: 6
-Kvernadze: 6
+Kvernadze: 0
 Castro S.: 6
 
 
@@ -101,7 +101,7 @@ Molina N.: 6
 Pulisic: 6
 Diouf: 6
 Taylor K.: 6
-Zaniolo: 6
+Zaniolo: 9
 Hutchinson: 6
 Ramos G.: 6
 Woltemade: 6
@@ -110,7 +110,7 @@ PANCHINA
 Turati: 6
 Muric: 6
 Kristensen T.: 6
-Palma: 6
+Palma: 0
 Theate: 6
 Ostigard: 6
 Mina: 6
@@ -120,7 +120,7 @@ Sarr P.: 6
 Simeone: 6
 Yildiz: 6
 Gnonto: 6
-Davis K.: 6
+Davis K.: 0
 
 
 A.C. Looters
@@ -142,7 +142,7 @@ Hojlund: 6
 PANCHINA
 Gila: 6
 Bartesaghi: 6
-Kabasele: 6
+Kabasele: 0
 Cristante: 6
 Perrone: 6
 Dybala: 6
@@ -163,9 +163,9 @@ Hermoso: 6
 Barella: 6
 Konè M.: 6
 Politano: 6
-Ghedjemis: 10
+Ghedjemis: 11.5
 Malen: 6
-Bobcek: 6
+Bobcek: 5.5
 
 PANCHINA
 Berardi: 6
@@ -180,7 +180,7 @@ El Shaarawy: 6
 Gaetano: 6
 Vlasic: 6
 Chukwueze: 6
-Okoye: 5
+Okoye: 3.5
 Perri: 6
 
 
@@ -219,7 +219,7 @@ Loop FC
 TITOLARI
 Sportiello: 6
 Ramon: 6
-Solet: 5
+Solet: 4
 Balerdi: 6
 Di Lorenzo: 6
 Spinazzola: 6
