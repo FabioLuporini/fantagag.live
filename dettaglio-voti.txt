@@ -2,12 +2,12 @@ Fc Amaca Boys
 ========================================
 
 TITOLARI
-Caprile: 6
+Caprile: 7
 Kalulu: 6
 Scalvini: 6
 Pavlovic: 6
 Bellanova: 6
-Thorstvedt: 6
+Thorstvedt: 10
 Frattesi: 6
 Sucic P.: 6
 De Bruyne: 6
@@ -16,7 +16,7 @@ De Ketelaere: 6
 
 PANCHINA
 Maignan: 6
-Falcone: 6
+Falcone: 4.5
 Bernasconi: 6
 Dragusin: 6
 Rrahmani: 6
@@ -35,7 +35,7 @@ Svilar: 6
 Lucumì: 6
 Bremer: 6
 Chalobah T.: 6
-Baturina: 6
+Baturina: 5
 Kessiè: 6
 Cissè A.: 6
 Koopmeiners: 6
@@ -45,7 +45,7 @@ Martinez L.: 6
 
 PANCHINA
 Gollini: 6
-Stankovic F.: 6
+Stankovic F.: 8
 Akanji: 6
 Pavard: 6
 Cambiaso: 6
@@ -70,7 +70,7 @@ Calò: 7.5
 Mora: 6
 Ekkelenkamp: 6.5
 Varela G.: 6
-Douvikas: 6
+Douvikas: 7
 Krstovic: 6
 
 PANCHINA
@@ -79,12 +79,12 @@ Motta: 6
 Badiashile: 6
 Kamara H.: 6
 Stones: 6
-Holm: 6
+Holm: 0
 Vojvoda: 7.5
 Samardzic: 6
 Gudmundsson A.: 6
 Jones C.: 6
-Massolin: 6
+Massolin: 0
 Raimondo: 6
 Kvernadze: 0
 Castro S.: 6
@@ -96,7 +96,7 @@ Real Barbarian
 TITOLARI
 Martinez Jo.: 6
 Dimarco: 6
-Idzes: 6
+Idzes: 6.5
 Molina N.: 6
 Pulisic: 6
 Diouf: 6
@@ -107,13 +107,13 @@ Ramos G.: 6
 Woltemade: 6
 
 PANCHINA
-Turati: 6
-Muric: 6
+Turati: 0
+Muric: 7.5
 Kristensen T.: 6
 Palma: 0
-Theate: 6
+Theate: 5
 Ostigard: 6
-Mina: 6
+Mina: 0
 Orsolini: 6
 Jashari: 6
 Sarr P.: 6
@@ -130,7 +130,7 @@ TITOLARI
 Provedel: 6
 Tavares N.: 6
 Ndicka: 6
-Miranda J.: 6
+Miranda J.: 7.5
 Rowe: 6
 Gonzalez N.: 6
 Romano: 6
@@ -144,9 +144,9 @@ Gila: 6
 Bartesaghi: 6
 Kabasele: 0
 Cristante: 6
-Perrone: 6
+Perrone: 6.5
 Dybala: 6
-Piccoli: 6
+Piccoli: 0
 Milinkovic-Savic V.: 6
 Fitz-Jim: 6
 
@@ -156,7 +156,7 @@ CA River Nave
 
 TITOLARI
 Bijlow: 6
-Tiago Gabriel: 6
+Tiago Gabriel: 5.5
 Delprato: 6
 Celik: 6
 Hermoso: 6
@@ -168,14 +168,14 @@ Malen: 6
 Bobcek: 5.5
 
 PANCHINA
-Berardi: 6
-Esposito Se.: 6
-Kempf: 6
+Berardi: 5.5
+Esposito Se.: 6.5
+Kempf: 5.5
 Romero D.: 6
 Diego Carlos: 6
 Koulierakis: 6
 Vasquez: 6
-Bernardeschi: 6
+Bernardeschi: 5.5
 El Shaarawy: 6
 Gaetano: 6
 Vlasic: 6
@@ -188,24 +188,24 @@ Fc Galaxy
 ========================================
 
 TITOLARI
-Butez: 6
-Kaiki: 6
+Butez: 5
+Kaiki: 5.5
 Jimenez A.: 6
 Couto: 6
 Moreira: 6
 Zaccagni: 6
 Mastantuono: 6
-Paz N.: 6
+Paz N.: 7.5
 Diao: 6
 Pellegrino M.: 6
-Laurientè: 6
+Laurientè: 5.5
 
 PANCHINA
-Sanchez Ro.: 6
+Sanchez Ro.: 0
 De Gea: 6
 Da Cunha: 6
 Kelly L.: 6
-Valle: 6
+Valle: 10
 Valdepenas: 6
 Mangas: 6
 Oulai: 6
@@ -218,7 +218,7 @@ Loop FC
 
 TITOLARI
 Sportiello: 6
-Ramon: 6
+Ramon: 10.5
 Solet: 4
 Balerdi: 6
 Di Lorenzo: 6
@@ -226,11 +226,11 @@ Spinazzola: 6
 McKennie: 6
 Modric: 6
 McTominay: 6
-Mbangula: 6
+Mbangula: 0
 Boga: 6
 
 PANCHINA
-Skorupski: 6
+Skorupski: 4
 Thuram: 6
 Bonny: 6
 Colpani: 6
