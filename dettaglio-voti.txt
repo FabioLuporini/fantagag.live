@@ -41,7 +41,7 @@ Cissè A.: 6
 Koopmeiners: 6
 Alajbegovic: 6
 Soulè: 6.5
-Martinez L.: 10
+Martinez L.: 13.5
 
 PANCHINA
 Gollini: 0
@@ -63,8 +63,8 @@ F,C SHAKA
 TITOLARI
 Vicario: 6
 Valeri: 6
-Bisseck: 6
-Spence: 5.5
+Bisseck: 0
+Spence: 5
 Goncalves P.: 6
 Calò: 7.5
 Mora: 0
@@ -83,7 +83,7 @@ Holm: 0
 Vojvoda: 7.5
 Samardzic: 6
 Gudmundsson A.: 0
-Jones C.: 6
+Jones C.: 5.5
 Massolin: 0
 Raimondo: 6
 Kvernadze: 0
@@ -127,7 +127,7 @@ A.C. Looters
 ========================================
 
 TITOLARI
-Provedel: 6
+Provedel: 0
 Tavares N.: 6.5
 Ndicka: 5
 Miranda J.: 7.5
@@ -148,7 +148,7 @@ Perrone: 6.5
 Dybala: 5.5
 Piccoli: 0
 Milinkovic-Savic V.: 6
-Fitz-Jim: 6
+Fitz-Jim: 0
 
 
 CA River Nave
@@ -160,7 +160,7 @@ Tiago Gabriel: 5.5
 Delprato: 6
 Celik: 6
 Hermoso: 5
-Barella: 9.5
+Barella: 10
 Konè M.: 5
 Politano: 6
 Ghedjemis: 11.5
@@ -178,10 +178,10 @@ Vasquez: 6
 Bernardeschi: 5.5
 El Shaarawy: 6
 Gaetano: 6
-Vlasic: 6
+Vlasic: 0
 Chukwueze: 6
 Okoye: 3.5
-Perri: 4
+Perri: 3
 
 
 Fc Galaxy
@@ -209,7 +209,7 @@ Valle: 10
 Valdepenas: 6
 Mangas: 6
 Oulai: 6
-Casadei: 6.5
+Casadei: 6
 Zambo Anguissa: 6
 
 
@@ -231,7 +231,7 @@ Boga: 6
 
 PANCHINA
 Skorupski: 4
-Thuram: 6
+Thuram: 0
 Bonny: 6
 Colpani: 6
 Beto: 6
