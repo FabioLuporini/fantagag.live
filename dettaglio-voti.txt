@@ -10,16 +10,16 @@ Bellanova: 6
 Thorstvedt: 10
 Frattesi: 6.5
 Sucic P.: 5
-De Bruyne: 6
+De Bruyne: 7.5
 Atta: 6
 De Ketelaere: 6
 
 PANCHINA
-Maignan: 6
+Maignan: 5
 Falcone: 4.5
 Bernasconi: 6
-Dragusin: 6
-Rrahmani: 6
+Dragusin: 5.5
+Rrahmani: 6.5
 Douglas Luiz: 6
 Mandragora: 10.5
 Scamacca: 6
@@ -53,7 +53,7 @@ Lulli: 5.5
 Comuzzo: 4.5
 Ederson D.S.: 6
 Lang: 6
-Lucca: 6
+Lucca: 0
 Cambiaghi: 6
 
 
@@ -62,10 +62,10 @@ F,C SHAKA
 
 TITOLARI
 Vicario: 6
-Valeri: 6
+Valeri: 7
 Bisseck: 0
 Spence: 5
-Goncalves P.: 6
+Goncalves P.: 0
 Calò: 7.5
 Mora: 0
 Ekkelenkamp: 6.5
@@ -76,7 +76,7 @@ Krstovic: 6
 PANCHINA
 Mandas: 5.5
 Motta: 0
-Badiashile: 6
+Badiashile: 5.5
 Kamara H.: 6
 Stones: 5
 Holm: 0
@@ -98,12 +98,12 @@ Martinez Jo.: 2.5
 Dimarco: 5.5
 Idzes: 6.5
 Molina N.: 6.5
-Pulisic: 6
+Pulisic: 10
 Diouf: 5.5
 Taylor K.: 5.5
 Zaniolo: 9
-Hutchinson: 6
-Ramos G.: 6
+Hutchinson: 5.5
+Ramos G.: 5
 Woltemade: 6
 
 PANCHINA
@@ -115,11 +115,11 @@ Theate: 5
 Ostigard: 6
 Mina: 0
 Orsolini: 6
-Jashari: 6
+Jashari: 0
 Sarr P.: 6
 Simeone: 10
 Yildiz: 6
-Gnonto: 6
+Gnonto: 5.5
 Davis K.: 0
 
 
@@ -137,17 +137,17 @@ Romano: 6
 Pasalic: 6
 Conceicao: 6
 Esposito F.P.: 5.5
-Hojlund: 6
+Hojlund: 5.5
 
 PANCHINA
-Gila: 6
+Gila: 6.5
 Bartesaghi: 6
 Kabasele: 0
 Cristante: 8
 Perrone: 6.5
 Dybala: 5.5
 Piccoli: 0
-Milinkovic-Savic V.: 6
+Milinkovic-Savic V.: 5
 Fitz-Jim: 0
 
 
@@ -157,7 +157,7 @@ CA River Nave
 TITOLARI
 Bijlow: 6
 Tiago Gabriel: 5.5
-Delprato: 6
+Delprato: 6.5
 Celik: 6
 Hermoso: 5
 Barella: 10
@@ -171,15 +171,15 @@ PANCHINA
 Berardi: 5.5
 Esposito Se.: 6.5
 Kempf: 5.5
-Romero D.: 6
-Diego Carlos: 6
+Romero D.: 5.5
+Diego Carlos: 0
 Koulierakis: 0
 Vasquez: 6
 Bernardeschi: 5.5
 El Shaarawy: 6
 Gaetano: 6
 Vlasic: 0
-Chukwueze: 6
+Chukwueze: 0
 Okoye: 3.5
 Perri: 3
 
@@ -190,27 +190,27 @@ Fc Galaxy
 TITOLARI
 Butez: 5
 Kaiki: 5.5
-Jimenez A.: 6
+Jimenez A.: 5
 Couto: 6
 Moreira: 6
 Zaccagni: 9
-Mastantuono: 6
+Mastantuono: 3.5
 Paz N.: 7.5
 Diao: 6
-Pellegrino M.: 6
+Pellegrino M.: 5.5
 Laurientè: 5.5
 
 PANCHINA
 Sanchez Ro.: 0
-De Gea: 6
+De Gea: 4.5
 Da Cunha: 6
 Kelly L.: 6
 Valle: 10
-Valdepenas: 6
+Valdepenas: 0
 Mangas: 6
-Oulai: 6
+Oulai: 5.5
 Casadei: 6
-Zambo Anguissa: 6
+Zambo Anguissa: 5.5
 
 
 Loop FC
@@ -221,11 +221,11 @@ Sportiello: 6
 Ramon: 10.5
 Solet: 4
 Balerdi: 5
-Di Lorenzo: 6
-Spinazzola: 6
+Di Lorenzo: 5
+Spinazzola: 0
 McKennie: 6
-Modric: 6
-McTominay: 6
+Modric: 5.5
+McTominay: 10
 Mbangula: 0
 Boga: 6
 
@@ -234,6 +234,6 @@ Skorupski: 4
 Thuram: 0
 Bonny: 6
 Colpani: 6
-Beto: 6
+Beto: 0
 
 
