@@ -3,16 +3,16 @@ CA River Nave
 
 TITOLARI
 Bijlow: 6
-Hermoso: 5.5
+Hermoso: 5
 Delprato: 6.5
 Vasquez: 6
 Politano: 6
-Konè M.: 6
+Konè M.: 6.5
 Barella: 14
 El Shaarawy: 6
 Bobcek: 4
 Ghedjemis: 5
-Malen: 5.5
+Malen: 5
 
 PANCHINA
 Koulierakis: 6
@@ -73,7 +73,7 @@ Ramon: 6.5
 Solet: 6
 Balerdi: 5
 Di Lorenzo: 6
-McKennie: 6
+McKennie: 6.5
 Modric: 6
 McTominay: 6
 Mbangula: 6
@@ -104,7 +104,7 @@ Taylor K.: 0
 Zaniolo: 6
 Ramos G.: 5
 Simeone: 6
-Woltemade: 9
+Woltemade: 9.5
 
 PANCHINA
 Turati: 0
@@ -127,16 +127,16 @@ PS Marlia United
 ========================================
 
 TITOLARI
-Svilar: 3.5
+Svilar: 2.5
 Pavard: 6.5
-Bremer: 6.5
+Bremer: 7
 Lulli: 5
 Ederson D.S.: 6
 Kessiè: 6
 Cissè A.: 5.5
-Koopmeiners: 6.5
+Koopmeiners: 6
 Alajbegovic: 6
-Soulè: 5
+Soulè: 5.5
 Martinez L.: 7.5
 
 PANCHINA
@@ -171,7 +171,7 @@ Varela G.: 6
 
 PANCHINA
 Motta: 0
-Vicario: 7
+Vicario: 7.5
 Stones: 0
 Kamara H.: 6
 Vojvoda: 6
@@ -222,13 +222,13 @@ A.C. Looters
 TITOLARI
 Provedel: 6
 Tavares N.: 7.5
-Ndicka: 5
+Ndicka: 4.5
 Miranda J.: 6
 Rowe: 6
-Gonzalez N.: 6
+Gonzalez N.: 5.5
 Romano: 6
 Pasalic: 6
-Conceicao: 6
+Conceicao: 10
 Esposito F.P.: 10.5
 Hojlund: 6
 
@@ -236,7 +236,7 @@ PANCHINA
 Gila: 6
 Bartesaghi: 5.5
 Kabasele: 6
-Cristante: 5.5
+Cristante: 6
 Perrone: 5.5
 Dybala: 5
 Piccoli: 6
