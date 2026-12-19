@@ -15,7 +15,7 @@ Ghedjemis: 5
 Malen: 5
 
 PANCHINA
-Koulierakis: 6
+Koulierakis: 0
 Bernardeschi: 6
 Kempf: 6
 Tiago Gabriel: 5.5
@@ -54,7 +54,7 @@ Valle: 5.5
 Kaiki: 0
 Couto: 7.5
 Valdepenas: 6
-Kelly L.: 6
+Kelly L.: 0
 Da Cunha: 7
 Oulai: 6
 Casadei: 6
@@ -85,7 +85,7 @@ Sportiello: 6
 Spinazzola: 6
 Colpani: 6
 Bonny: 10
-Boga: 6
+Boga: 0
 Raspadori: 6
 Beto: 6
 
@@ -113,12 +113,12 @@ Kristensen T.: 6
 Palma: 6
 Ostigard: 6
 Mina: 6
-Molina N.: 6
+Molina N.: 0
 Jashari: 5.5
-Sarr P.: 6
+Sarr P.: 0
 Orsolini: 6
 Diouf: 0
-Yildiz: 6
+Yildiz: 0
 Gnonto: 6
 Davis K.: 6
 
@@ -134,16 +134,16 @@ Lulli: 5
 Ederson D.S.: 6
 Kessiè: 6
 Cissè A.: 5.5
-Koopmeiners: 6
-Alajbegovic: 6
+Koopmeiners: 6.5
+Alajbegovic: 0
 Soulè: 5.5
 Martinez L.: 7.5
 
 PANCHINA
-Gollini: 6
+Gollini: 0
 Stankovic F.: 6
 Akanji: 6.5
-Cambiaso: 6.5
+Cambiaso: 7
 Chalobah T.: 6.5
 Comuzzo: 6
 Lucumì: 7.5
@@ -161,7 +161,7 @@ Mandas: 4.5
 Valeri: 7.5
 Spence: 6
 Bisseck: 5.5
-Mora: 6
+Mora: 0
 Goncalves P.: 6
 Calò: 4.5
 Samardzic: 6
@@ -171,7 +171,7 @@ Varela G.: 6
 
 PANCHINA
 Motta: 0
-Vicario: 7.5
+Vicario: 8
 Stones: 0
 Kamara H.: 6
 Vojvoda: 6
@@ -183,7 +183,7 @@ Ekkelenkamp: 6
 Massolin: 6
 Raimondo: 8.5
 Kvernadze: 5.5
-Castro S.: 6
+Castro S.: 0
 
 
 Fc Amaca Boys
@@ -210,7 +210,7 @@ Scalvini: 6
 Rrahmani: 6
 Bernasconi: 6
 De Bruyne: 6
-Douglas Luiz: 6
+Douglas Luiz: 0
 Scamacca: 6
 Bowie: 7.5
 Santos A.: 6
@@ -222,7 +222,7 @@ A.C. Looters
 TITOLARI
 Provedel: 6
 Tavares N.: 7.5
-Ndicka: 4.5
+Ndicka: 4
 Miranda J.: 6
 Rowe: 6
 Gonzalez N.: 5.5
