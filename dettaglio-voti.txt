@@ -3,7 +3,7 @@ CA River Nave
 
 TITOLARI
 Bijlow: 6
-Hermoso: 6
+Hermoso: 5.5
 Delprato: 6.5
 Vasquez: 6
 Politano: 6
@@ -12,7 +12,7 @@ Barella: 14
 El Shaarawy: 6
 Bobcek: 4
 Ghedjemis: 5
-Malen: 6
+Malen: 5.5
 
 PANCHINA
 Koulierakis: 6
@@ -24,7 +24,7 @@ Esposito Se.: 9
 Berardi: 5
 Romero D.: 0
 Gaetano: 6
-Chukwueze: 6
+Chukwueze: 0
 Diego Carlos: 0
 Celik: 6
 Perri: 6
@@ -40,27 +40,27 @@ Bastoni: 6
 Jimenez A.: 6
 Mangas: 6
 Zaccagni: 9
-Paz N.: 6
+Paz N.: 10
 Mastantuono: 6
-Moreira: 5.5
+Moreira: 6
 Adams C.: 6
 Pellegrino M.: 6
 Laurientè: 5.5
 
 PANCHINA
-Sanchez Ro.: 6
-Butez: 7
-Valle: 6
-Kaiki: 6
-Couto: 6
+Sanchez Ro.: 0
+Butez: 5
+Valle: 5.5
+Kaiki: 0
+Couto: 7.5
 Valdepenas: 6
 Kelly L.: 6
-Da Cunha: 6.5
+Da Cunha: 7
 Oulai: 6
 Casadei: 6
 Yeboah J.: 6
-Diao: 6
-Kean: 6
+Diao: 5.5
+Kean: 0
 Zambo Anguissa: 6
 
 
@@ -71,14 +71,14 @@ TITOLARI
 Skorupski: 6
 Ramon: 6.5
 Solet: 6
-Balerdi: 6
+Balerdi: 5
 Di Lorenzo: 6
 McKennie: 6
 Modric: 6
 McTominay: 6
 Mbangula: 6
 Thuram: 10
-Kolo Muani: 6
+Kolo Muani: 10.5
 
 PANCHINA
 Sportiello: 6
@@ -98,13 +98,13 @@ Martinez Jo.: 0
 Dimarco: 9.5
 Idzes: 7.5
 Theate: 6
-Pulisic: 6
-Hutchinson: 6
+Pulisic: 10
+Hutchinson: 0
 Taylor K.: 0
 Zaniolo: 6
-Ramos G.: 5.5
+Ramos G.: 5
 Simeone: 6
-Woltemade: 6
+Woltemade: 9
 
 PANCHINA
 Turati: 0
@@ -114,7 +114,7 @@ Palma: 6
 Ostigard: 6
 Mina: 6
 Molina N.: 6
-Jashari: 6
+Jashari: 5.5
 Sarr P.: 6
 Orsolini: 6
 Diouf: 0
@@ -127,27 +127,27 @@ PS Marlia United
 ========================================
 
 TITOLARI
-Svilar: 6
+Svilar: 3.5
 Pavard: 6.5
-Bremer: 6
-Lulli: 6
+Bremer: 6.5
+Lulli: 5
 Ederson D.S.: 6
 Kessiè: 6
 Cissè A.: 5.5
-Koopmeiners: 6
+Koopmeiners: 6.5
 Alajbegovic: 6
-Soulè: 6
+Soulè: 5
 Martinez L.: 7.5
 
 PANCHINA
 Gollini: 6
 Stankovic F.: 6
 Akanji: 6.5
-Cambiaso: 6
+Cambiaso: 6.5
 Chalobah T.: 6.5
 Comuzzo: 6
-Lucumì: 6
-Baturina: 6
+Lucumì: 7.5
+Baturina: 0
 Lang: 6
 Lucca: 6
 Cambiaghi: 6
@@ -166,12 +166,12 @@ Goncalves P.: 6
 Calò: 4.5
 Samardzic: 6
 Krstovic: 6
-Douvikas: 6
+Douvikas: 5.5
 Varela G.: 6
 
 PANCHINA
 Motta: 0
-Vicario: 6
+Vicario: 7
 Stones: 0
 Kamara H.: 6
 Vojvoda: 6
@@ -190,10 +190,10 @@ Fc Amaca Boys
 ========================================
 
 TITOLARI
-Maignan: 7
+Maignan: 5
 Kalulu: 6
 Dragusin: 6
-Pavlovic: 5.5
+Pavlovic: 6.5
 Thorstvedt: 10
 Mandragora: 6
 Sucic P.: 0
@@ -222,7 +222,7 @@ A.C. Looters
 TITOLARI
 Provedel: 6
 Tavares N.: 7.5
-Ndicka: 6
+Ndicka: 5
 Miranda J.: 6
 Rowe: 6
 Gonzalez N.: 6
@@ -236,9 +236,9 @@ PANCHINA
 Gila: 6
 Bartesaghi: 5.5
 Kabasele: 6
-Cristante: 6
-Perrone: 6
-Dybala: 6
+Cristante: 5.5
+Perrone: 5.5
+Dybala: 5
 Piccoli: 6
 Milinkovic-Savic V.: 6
 Fitz-Jim: 6
