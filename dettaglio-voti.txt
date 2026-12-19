@@ -4,7 +4,7 @@ CA River Nave
 TITOLARI
 Bijlow: 6
 Hermoso: 6
-Delprato: 7.5
+Delprato: 6.5
 Vasquez: 6
 Politano: 6
 Konè M.: 6
@@ -20,12 +20,12 @@ Bernardeschi: 6
 Kempf: 6
 Tiago Gabriel: 5.5
 Vlasic: 6
-Esposito Se.: 6
+Esposito Se.: 9
 Berardi: 5
-Romero D.: 6
+Romero D.: 0
 Gaetano: 6
 Chukwueze: 6
-Diego Carlos: 6
+Diego Carlos: 0
 Celik: 6
 Perri: 6
 Okoye: 6
@@ -45,11 +45,11 @@ Mastantuono: 6
 Moreira: 6
 Adams C.: 6
 Pellegrino M.: 6
-Laurientè: 6
+Laurientè: 5.5
 
 PANCHINA
 Sanchez Ro.: 6
-Butez: 6
+Butez: 7
 Valle: 6
 Kaiki: 6
 Couto: 6
@@ -96,7 +96,7 @@ Real Barbarian
 TITOLARI
 Martinez Jo.: 0
 Dimarco: 9.5
-Idzes: 6
+Idzes: 7.5
 Theate: 6
 Pulisic: 6
 Hutchinson: 6
@@ -107,7 +107,7 @@ Simeone: 6
 Woltemade: 6
 
 PANCHINA
-Turati: 6
+Turati: 0
 Muric: 5
 Kristensen T.: 6
 Palma: 6
@@ -158,7 +158,7 @@ F,C SHAKA
 
 TITOLARI
 Mandas: 4.5
-Valeri: 9.5
+Valeri: 7.5
 Spence: 6
 Bisseck: 5.5
 Mora: 6
@@ -190,11 +190,11 @@ Fc Amaca Boys
 ========================================
 
 TITOLARI
-Maignan: 6
+Maignan: 7
 Kalulu: 6
 Dragusin: 6
 Pavlovic: 6
-Thorstvedt: 5.5
+Thorstvedt: 10
 Mandragora: 6
 Sucic P.: 0
 Frattesi: 11
@@ -212,7 +212,7 @@ Bernasconi: 6
 De Bruyne: 6
 Douglas Luiz: 6
 Scamacca: 6
-Bowie: 6
+Bowie: 7.5
 Santos A.: 6
 
 
