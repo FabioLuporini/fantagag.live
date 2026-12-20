@@ -72,16 +72,16 @@ Skorupski: 5
 Ramon: 6.5
 Solet: 6.5
 Balerdi: 5
-Di Lorenzo: 6
+Di Lorenzo: 7.5
 McKennie: 6.5
 Modric: 6
-McTominay: 6.5
+McTominay: 10
 Mbangula: 7.5
 Thuram: 10
 Kolo Muani: 10.5
 
 PANCHINA
-Sportiello: 5
+Sportiello: 3
 Spinazzola: 6
 Colpani: 0
 Bonny: 10
@@ -132,7 +132,7 @@ Pavard: 6.5
 Bremer: 7
 Lulli: 5
 Ederson D.S.: 6
-Kessiè: 9
+Kessiè: 8.5
 Cissè A.: 5.5
 Koopmeiners: 6.5
 Alajbegovic: 0
@@ -175,7 +175,7 @@ Vicario: 8
 Stones: 0
 Kamara H.: 7.5
 Vojvoda: 0
-Badiashile: 6.5
+Badiashile: 6
 Holm: 0
 Gudmundsson A.: 0
 Jones C.: 6
@@ -205,8 +205,8 @@ De Ketelaere: 6
 PANCHINA
 Caprile: 5.5
 Falcone: 0.5
-Bellanova: 6
-Scalvini: 5.5
+Bellanova: 5.5
+Scalvini: 5
 Rrahmani: 6
 Bernasconi: 6
 De Bruyne: 6
