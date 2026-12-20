@@ -2,10 +2,10 @@ CA River Nave
 ========================================
 
 TITOLARI
-Bijlow: 6
+Bijlow: 4.5
 Hermoso: 5
 Delprato: 6.5
-Vasquez: 6
+Vasquez: 5.5
 Politano: 6
 Konè M.: 6.5
 Barella: 14
@@ -19,7 +19,7 @@ Koulierakis: 0
 Bernardeschi: 0
 Kempf: 6
 Tiago Gabriel: 5.5
-Vlasic: 6
+Vlasic: 0
 Esposito Se.: 9
 Berardi: 5
 Romero D.: 0
@@ -28,7 +28,7 @@ Chukwueze: 0
 Diego Carlos: 0
 Celik: 6
 Perri: 7
-Okoye: 6
+Okoye: 7
 
 
 Fc Galaxy
@@ -58,7 +58,7 @@ Kelly L.: 0
 Da Cunha: 7
 Oulai: 3.5
 Casadei: 6
-Yeboah J.: 6
+Yeboah J.: 0
 Diao: 5.5
 Kean: 0
 Zambo Anguissa: 6
@@ -70,7 +70,7 @@ Loop FC
 TITOLARI
 Skorupski: 5
 Ramon: 6.5
-Solet: 6
+Solet: 6.5
 Balerdi: 5
 Di Lorenzo: 6
 McKennie: 6.5
@@ -81,9 +81,9 @@ Thuram: 10
 Kolo Muani: 10.5
 
 PANCHINA
-Sportiello: 6
+Sportiello: 7
 Spinazzola: 6
-Colpani: 6
+Colpani: 0
 Bonny: 10
 Boga: 0
 Raspadori: 6
@@ -101,7 +101,7 @@ Theate: 6.5
 Pulisic: 10
 Hutchinson: 0
 Taylor K.: 0
-Zaniolo: 6
+Zaniolo: 7
 Ramos G.: 5
 Simeone: 6.5
 Woltemade: 9.5
@@ -110,8 +110,8 @@ PANCHINA
 Turati: 0
 Muric: 5
 Kristensen T.: 6
-Palma: 6
-Ostigard: 6
+Palma: 6.5
+Ostigard: 0
 Mina: 4.5
 Molina N.: 0
 Jashari: 5.5
@@ -120,7 +120,7 @@ Orsolini: 0
 Diouf: 0
 Yildiz: 0
 Gnonto: 6.5
-Davis K.: 6
+Davis K.: 0
 
 
 PS Marlia United
@@ -145,7 +145,7 @@ Stankovic F.: 3
 Akanji: 6.5
 Cambiaso: 7
 Chalobah T.: 6.5
-Comuzzo: 6
+Comuzzo: 0
 Lucumì: 7.5
 Baturina: 0
 Lang: 6
@@ -173,13 +173,13 @@ PANCHINA
 Motta: 0
 Vicario: 8
 Stones: 0
-Kamara H.: 6
-Vojvoda: 6
+Kamara H.: 7.5
+Vojvoda: 0
 Badiashile: 6
 Holm: 0
 Gudmundsson A.: 0
 Jones C.: 6
-Ekkelenkamp: 6
+Ekkelenkamp: 7
 Massolin: 6
 Raimondo: 8.5
 Kvernadze: 5.5
@@ -235,12 +235,12 @@ Hojlund: 6
 PANCHINA
 Gila: 6
 Bartesaghi: 5.5
-Kabasele: 6
+Kabasele: 7
 Cristante: 6
 Perrone: 5.5
 Dybala: 5
 Piccoli: 9
-Milinkovic-Savic V.: 6
-Fitz-Jim: 6
+Milinkovic-Savic V.: 7
+Fitz-Jim: 0
 
 
