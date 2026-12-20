@@ -6,7 +6,7 @@ Bijlow: 4.5
 Hermoso: 5
 Delprato: 6.5
 Vasquez: 5.5
-Politano: 6
+Politano: 7.5
 Konè M.: 6.5
 Barella: 14
 El Shaarawy: 6
@@ -75,13 +75,13 @@ Balerdi: 5
 Di Lorenzo: 6
 McKennie: 6.5
 Modric: 6
-McTominay: 6
+McTominay: 6.5
 Mbangula: 7.5
 Thuram: 10
 Kolo Muani: 10.5
 
 PANCHINA
-Sportiello: 7
+Sportiello: 5
 Spinazzola: 6
 Colpani: 0
 Bonny: 10
@@ -109,7 +109,7 @@ Woltemade: 9.5
 PANCHINA
 Turati: 0
 Muric: 5
-Kristensen T.: 6
+Kristensen T.: 5.5
 Palma: 6.5
 Ostigard: 0
 Mina: 4.5
@@ -132,7 +132,7 @@ Pavard: 6.5
 Bremer: 7
 Lulli: 5
 Ederson D.S.: 6
-Kessiè: 6
+Kessiè: 9
 Cissè A.: 5.5
 Koopmeiners: 6.5
 Alajbegovic: 0
@@ -148,7 +148,7 @@ Chalobah T.: 6.5
 Comuzzo: 0
 Lucumì: 7.5
 Baturina: 0
-Lang: 6
+Lang: 6.5
 Lucca: 6
 Cambiaghi: 7
 
@@ -175,7 +175,7 @@ Vicario: 8
 Stones: 0
 Kamara H.: 7.5
 Vojvoda: 0
-Badiashile: 6
+Badiashile: 6.5
 Holm: 0
 Gudmundsson A.: 0
 Jones C.: 6
@@ -206,7 +206,7 @@ PANCHINA
 Caprile: 5.5
 Falcone: 0.5
 Bellanova: 6
-Scalvini: 6
+Scalvini: 5.5
 Rrahmani: 6
 Bernasconi: 6
 De Bruyne: 6
@@ -227,10 +227,10 @@ Miranda J.: 5.5
 Rowe: 6
 Gonzalez N.: 5.5
 Romano: 6
-Pasalic: 6
+Pasalic: 6.5
 Conceicao: 10
 Esposito F.P.: 10.5
-Hojlund: 6
+Hojlund: 10
 
 PANCHINA
 Gila: 6
@@ -240,7 +240,7 @@ Cristante: 6
 Perrone: 5.5
 Dybala: 5
 Piccoli: 9
-Milinkovic-Savic V.: 7
+Milinkovic-Savic V.: 5
 Fitz-Jim: 0
 
 
