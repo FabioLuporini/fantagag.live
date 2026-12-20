@@ -86,7 +86,7 @@ Spinazzola: 5.5
 Colpani: 0
 Bonny: 10
 Boga: 0
-Raspadori: 6
+Raspadori: 0
 Beto: 5.5
 
 
@@ -149,7 +149,7 @@ Comuzzo: 0
 Lucumì: 7.5
 Baturina: 0
 Lang: 5.5
-Lucca: 6
+Lucca: 0
 Cambiaghi: 7
 
 
@@ -164,7 +164,7 @@ Bisseck: 5.5
 Mora: 0
 Goncalves P.: 6
 Calò: 4.5
-Samardzic: 6
+Samardzic: 0
 Krstovic: 10
 Douvikas: 5.5
 Varela G.: 9.5
@@ -207,11 +207,11 @@ Caprile: 5.5
 Falcone: 0.5
 Bellanova: 5.5
 Scalvini: 5
-Rrahmani: 6
-Bernasconi: 6
-De Bruyne: 6
+Rrahmani: 0
+Bernasconi: 0
+De Bruyne: 0
 Douglas Luiz: 0
-Scamacca: 6
+Scamacca: 0
 Bowie: 7.5
 Santos A.: 6
 
@@ -224,10 +224,10 @@ Provedel: 6
 Tavares N.: 7.5
 Ndicka: 4
 Miranda J.: 5.5
-Rowe: 6
+Rowe: 6.5
 Gonzalez N.: 5.5
 Romano: 6
-Pasalic: 6
+Pasalic: 6.5
 Conceicao: 10
 Esposito F.P.: 10.5
 Hojlund: 9.5
