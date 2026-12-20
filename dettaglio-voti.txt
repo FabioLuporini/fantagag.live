@@ -35,16 +35,16 @@ Fc Galaxy
 ========================================
 
 TITOLARI
-De Gea: 6
+De Gea: 5
 Bastoni: 6
-Jimenez A.: 6
+Jimenez A.: 6.5
 Mangas: 6
 Zaccagni: 9
 Paz N.: 10
 Mastantuono: 6
 Moreira: 6
 Adams C.: 6
-Pellegrino M.: 6
+Pellegrino M.: 10
 Laurientè: 5.5
 
 PANCHINA
@@ -56,7 +56,7 @@ Couto: 7.5
 Valdepenas: 6
 Kelly L.: 0
 Da Cunha: 7
-Oulai: 6
+Oulai: 3.5
 Casadei: 6
 Yeboah J.: 6
 Diao: 5.5
@@ -68,7 +68,7 @@ Loop FC
 ========================================
 
 TITOLARI
-Skorupski: 6
+Skorupski: 5
 Ramon: 6.5
 Solet: 6
 Balerdi: 5
@@ -119,7 +119,7 @@ Sarr P.: 0
 Orsolini: 6
 Diouf: 0
 Yildiz: 0
-Gnonto: 6
+Gnonto: 6.5
 Davis K.: 6
 
 
@@ -150,7 +150,7 @@ Lucumì: 7.5
 Baturina: 0
 Lang: 6
 Lucca: 6
-Cambiaghi: 6
+Cambiaghi: 6.5
 
 
 F,C SHAKA
@@ -192,13 +192,13 @@ Fc Amaca Boys
 TITOLARI
 Maignan: 5
 Kalulu: 6
-Dragusin: 6
+Dragusin: 5
 Pavlovic: 6.5
 Thorstvedt: 10
 Mandragora: 6
 Sucic P.: 0
 Frattesi: 11
-Atta: 6
+Atta: 6.5
 Pinamonti: 6
 De Ketelaere: 6
 
@@ -223,7 +223,7 @@ TITOLARI
 Provedel: 6
 Tavares N.: 7.5
 Ndicka: 4
-Miranda J.: 6
+Miranda J.: 5.5
 Rowe: 6
 Gonzalez N.: 5.5
 Romano: 6
