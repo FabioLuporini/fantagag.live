@@ -1,1 +1,1 @@
-[('Fc Galaxy', 74.5, '3-4-3'), ('Real Barbarian', 74.5, '3-4-3'), ('Loop FC', 73.5, '4-4-2'), ('Fc Amaca Boys', 73.5, '3-5-2'), ('A.C. Looters', 72.5, '3-5-2'), ('CA River Nave', 68.5, '3-4-3'), ('PS Marlia United', 64.5, '4-4-2'), ('F,C SHAKA', 62.0, '3-4-3')]
+[('Real Barbarian', 76.0, '4-3-3'), ('Fc Amaca Boys', 75.5, '3-5-2'), ('Loop FC', 75.0, '4-4-2'), ('Fc Galaxy', 72.5, '3-4-3'), ('A.C. Looters', 72.5, '3-5-2'), ('CA River Nave', 68.5, '3-4-3'), ('F,C SHAKA', 65.5, '3-4-3'), ('PS Marlia United', 64.5, '4-4-2')]

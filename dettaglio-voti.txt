@@ -16,7 +16,7 @@ Malen: 5
 
 PANCHINA
 Koulierakis: 0
-Bernardeschi: 6
+Bernardeschi: 0
 Kempf: 6
 Tiago Gabriel: 5.5
 Vlasic: 6
@@ -27,7 +27,7 @@ Gaetano: 6
 Chukwueze: 0
 Diego Carlos: 0
 Celik: 6
-Perri: 6
+Perri: 7
 Okoye: 6
 
 
@@ -35,13 +35,13 @@ Fc Galaxy
 ========================================
 
 TITOLARI
-De Gea: 5
+De Gea: 3
 Bastoni: 6
 Jimenez A.: 6.5
-Mangas: 6
+Mangas: 6.5
 Zaccagni: 9
 Paz N.: 10
-Mastantuono: 6
+Mastantuono: 5.5
 Moreira: 6
 Adams C.: 6
 Pellegrino M.: 10
@@ -53,7 +53,7 @@ Butez: 5
 Valle: 5.5
 Kaiki: 0
 Couto: 7.5
-Valdepenas: 6
+Valdepenas: 0
 Kelly L.: 0
 Da Cunha: 7
 Oulai: 3.5
@@ -76,7 +76,7 @@ Di Lorenzo: 6
 McKennie: 6.5
 Modric: 6
 McTominay: 6
-Mbangula: 6
+Mbangula: 7.5
 Thuram: 10
 Kolo Muani: 10.5
 
@@ -87,7 +87,7 @@ Colpani: 6
 Bonny: 10
 Boga: 0
 Raspadori: 6
-Beto: 6
+Beto: 5.5
 
 
 Real Barbarian
@@ -97,13 +97,13 @@ TITOLARI
 Martinez Jo.: 0
 Dimarco: 9.5
 Idzes: 7.5
-Theate: 6
+Theate: 6.5
 Pulisic: 10
 Hutchinson: 0
 Taylor K.: 0
 Zaniolo: 6
 Ramos G.: 5
-Simeone: 6
+Simeone: 6.5
 Woltemade: 9.5
 
 PANCHINA
@@ -112,11 +112,11 @@ Muric: 5
 Kristensen T.: 6
 Palma: 6
 Ostigard: 6
-Mina: 6
+Mina: 4.5
 Molina N.: 0
 Jashari: 5.5
 Sarr P.: 0
-Orsolini: 6
+Orsolini: 0
 Diouf: 0
 Yildiz: 0
 Gnonto: 6.5
@@ -141,7 +141,7 @@ Martinez L.: 7.5
 
 PANCHINA
 Gollini: 0
-Stankovic F.: 6
+Stankovic F.: 3
 Akanji: 6.5
 Cambiaso: 7
 Chalobah T.: 6.5
@@ -150,7 +150,7 @@ Lucumì: 7.5
 Baturina: 0
 Lang: 6
 Lucca: 6
-Cambiaghi: 6.5
+Cambiaghi: 7
 
 
 F,C SHAKA
@@ -167,7 +167,7 @@ Calò: 4.5
 Samardzic: 6
 Krstovic: 6
 Douvikas: 5.5
-Varela G.: 6
+Varela G.: 9.5
 
 PANCHINA
 Motta: 0
@@ -176,7 +176,7 @@ Stones: 0
 Kamara H.: 6
 Vojvoda: 6
 Badiashile: 6
-Holm: 6
+Holm: 0
 Gudmundsson A.: 0
 Jones C.: 6
 Ekkelenkamp: 6
@@ -192,18 +192,18 @@ Fc Amaca Boys
 TITOLARI
 Maignan: 5
 Kalulu: 6
-Dragusin: 5
+Dragusin: 4.5
 Pavlovic: 6.5
 Thorstvedt: 10
-Mandragora: 6
+Mandragora: 9
 Sucic P.: 0
 Frattesi: 11
-Atta: 6.5
+Atta: 6
 Pinamonti: 6
 De Ketelaere: 6
 
 PANCHINA
-Caprile: 6
+Caprile: 5.5
 Falcone: 0.5
 Bellanova: 6
 Scalvini: 6
@@ -239,7 +239,7 @@ Kabasele: 6
 Cristante: 6
 Perrone: 5.5
 Dybala: 5
-Piccoli: 6
+Piccoli: 9
 Milinkovic-Savic V.: 6
 Fitz-Jim: 6
 
